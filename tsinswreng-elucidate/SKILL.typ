@@ -1,7 +1,7 @@
 //.Tsinswreng\Skills\tsinswreng-elucidate\tsinswreng-elucidate\SKILL.typ
 //_Mvn\_Common.typ
-// #import "../../../../_Mvn/_Common.typ": *
-// #show: _Show
+#import "../../../../_Mvn/_Common.typ": *
+//#show: _Show
 
 #import "Body.typ": *
 \-\-\-
@@ -13,4 +13,8 @@ description: 如何輸出規範易懂的人話
 \-\-\-
 
 //#Body(P:P)
-#Body()
+#Body(
+	I:I,
+	Ol:Ol,
+	Ul:Ul
+)
